@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Weather App</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Weather Dashboard</h1>
+
+<input type="text" id="city" placeholder="Enter City">
+<button onclick="getWeather()">Get Weather</button>
+
+<div id="weatherInfo">
+
+<p id="temperature"></p>
+<p id="humidity"></p>
+<p id="wind"></p>
+<p id="condition"></p>
+
+</div>
+
+<canvas id="weatherChart"></canvas>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
